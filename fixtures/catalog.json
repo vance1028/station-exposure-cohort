@@ -1,0 +1,87 @@
+{
+  "stations": [
+    {
+      "id": "CRAG",
+      "class": "scheduled",
+      "bufferFrames": 90,
+      "clockErrorMs": 18,
+      "views": [
+        "high"
+      ],
+      "modes": [
+        "survey",
+        "fast"
+      ]
+    },
+    {
+      "id": "VALE",
+      "class": "confirmable",
+      "bufferFrames": 72,
+      "clockErrorMs": 8,
+      "views": [
+        "low"
+      ],
+      "modes": [
+        "survey",
+        "fast"
+      ]
+    },
+    {
+      "id": "SLOPE",
+      "class": "confirmable",
+      "bufferFrames": 54,
+      "clockErrorMs": 12,
+      "views": [
+        "high"
+      ],
+      "modes": [
+        "survey",
+        "fast"
+      ]
+    },
+    {
+      "id": "MEADOW",
+      "class": "confirmable",
+      "bufferFrames": 60,
+      "clockErrorMs": 11,
+      "views": [
+        "mid"
+      ],
+      "modes": [
+        "survey"
+      ]
+    }
+  ],
+  "modes": {
+    "survey": {
+      "framesPerSecond": 2,
+      "calibration": "visible-a"
+    },
+    "fast": {
+      "framesPerSecond": 6,
+      "calibration": "visible-b"
+    }
+  },
+  "offers": {
+    "survey-pair": {
+      "count": 2,
+      "requiredViews": [],
+      "mode": "survey",
+      "commonMs": 4000
+    },
+    "valley-pair": {
+      "count": 2,
+      "requiredViews": [
+        "low"
+      ],
+      "mode": "survey",
+      "commonMs": 6000
+    },
+    "fast-pair": {
+      "count": 2,
+      "requiredViews": [],
+      "mode": "fast",
+      "commonMs": 5000
+    }
+  }
+}

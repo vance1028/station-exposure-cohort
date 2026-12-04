@@ -1,0 +1,11 @@
+{"id": "cap-01", "kind": "request", "source": "DESK", "at": 5, "data": {"requestId": "joint-l", "offer": "valley-pair", "startMs": 40000, "endMs": 53000, "requested": ["SLOPE", "VALE"], "substitution": false}}
+{"id": "cap-02", "kind": "request", "source": "DESK", "at": 6, "data": {"requestId": "joint-h", "offer": "fast-pair", "startMs": 44000, "endMs": 55000, "requested": ["CRAG", "VALE"], "substitution": true}}
+{"id": "cap-03", "kind": "saved", "source": "CRAG", "at": 20, "data": {"generation": "g14", "mode": "fast", "effectiveLocalMs": 42018}}
+{"id": "cap-04", "kind": "staged", "source": "VALE", "at": 24, "data": {"generation": "g51", "mode": "fast", "loaded": true}}
+{"id": "cap-05", "kind": "link", "source": "CRAG", "at": 29, "data": {"online": false}}
+{"id": "cap-06", "kind": "request", "source": "DESK", "at": 31, "data": {"requestId": "joint-s", "offer": "survey-pair", "startMs": 45000, "endMs": 50500, "requested": ["SLOPE", "MEADOW"], "substitution": true}}
+{"id": "cap-07", "kind": "frame-run", "source": "VALE", "at": 54, "data": {"generation": "g50", "mode": "survey", "calibration": "visible-a", "first": 341, "count": 20, "startMs": 42004, "endMs": 52004}}
+{"id": "cap-08", "kind": "frame-run", "source": "SLOPE", "at": 55, "data": {"generation": "g80", "mode": "survey", "calibration": "visible-a", "first": 109, "count": 25, "startMs": 41002, "endMs": 53502}}
+{"id": "cap-09", "kind": "frame-run", "source": "MEADOW", "at": 57, "data": {"generation": "g6", "mode": "survey", "calibration": "visible-a", "first": 325, "count": 14, "startMs": 44500, "endMs": 51500}}
+{"id": "cap-10", "kind": "readback", "source": "CRAG", "at": 61, "data": {"generation": "g14", "mode": "fast", "effectiveLocalMs": 42018, "boot": 7}}
+{"id": "cap-11", "kind": "frame-run", "source": "CRAG", "at": 62, "data": {"generation": "g14", "mode": "fast", "calibration": "visible-b", "first": 46, "count": 72, "startMs": 42018, "endMs": 54018}}
